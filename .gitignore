@@ -1,0 +1,9 @@
+lib/
+bin/
+include/
+share/
+.env
+pyvenv.cfg
+
+.DS_Store
+data/
