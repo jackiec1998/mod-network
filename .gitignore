@@ -6,4 +6,7 @@ share/
 pyvenv.cfg
 
 .DS_Store
-data/
+
+data/label_bots.csv
+data/RS_2025-06.zst
+data/moderators.pkl
