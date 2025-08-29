@@ -10,3 +10,13 @@ Using the list of subreddits, pull: (1) the list of moderators, (2) the ID, and 
 subreddit,id,moderators,subscribers,timestamp
 pics,<id>,"<mod-1>,<mod-2>,<mod-3>",<subscribers>,<timestamp>
 ```
+
+## Notes
+
+1. Package to visualize the moderation graph: https://github.com/vasturiano/force-graph?tab=readme-ov-file
+1. [trendingtattler](https://www.reddit.com/user/trendingtattler/): Bot that comments whether a post had made it onto r/popular.
+
+## Previous Efforts
+
+1. July 10, 2013 [Visualization](https://tz18.github.io/interlockingmoderatorship/displaymods/index.html), [GitHub Repository](https://github.com/tz18/interlockingmoderatorship), [Write Up](https://www.reddit.com/r/TheoryOfReddit/comments/1i0e1c/analysis_and_visualization_of_the_more_full/)
+1. March 10, 2025 - [Picture from u/The_IT_Dude with 500 subreddits](https://www.reddit.com/r/dataisbeautiful/comments/1j8a02c/oc_visualization_of_subreddit_moderation_team/)
